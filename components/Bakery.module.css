@@ -1,0 +1,66 @@
+.bakerySection {
+  background-color: var(--variant-navy);
+  color: var(--variant-white);
+  padding: 6rem 0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header h2 {
+  color: var(--primary-gold) !important;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  border: 1px solid rgba(184, 147, 78, 0.2);
+}
+
+.card:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+  border-color: var(--primary-gold);
+}
+
+.imageWrapper {
+  position: relative;
+  height: 250px;
+}
+
+.content {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.type {
+  display: block;
+  color: var(--primary-gold);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--variant-white);
+}

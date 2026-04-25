@@ -1,0 +1,134 @@
+.header {
+  background-color: var(--variant-white);
+  box-shadow: var(--shadow-soft);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: var(--border-gold);
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logoWrapper {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.logoText {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: var(--primary-blue);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.logoSubText {
+  font-size: 0.7rem;
+  color: var(--primary-gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.morPankh {
+  position: absolute;
+  right: -25px;
+  top: -5px;
+  font-size: 1.2rem;
+  transform: rotate(15deg);
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.navList li a {
+  font-weight: 500;
+  color: var(--text-dark);
+  transition: var(--transition-smooth);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.navList li a:hover {
+  color: var(--primary-gold);
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdownContent {
+  display: none;
+  position: absolute;
+  background-color: var(--variant-white);
+  min-width: 200px;
+  box-shadow: var(--shadow-soft);
+  z-index: 10;
+  border-top: 3px solid var(--primary-gold);
+  padding: 0.5rem 0;
+  top: 100%;
+  left: 0;
+}
+
+.dropdownContent a {
+  color: var(--text-dark) !important;
+  padding: 0.8rem 1.5rem !important;
+  text-decoration: none;
+  display: block;
+  font-size: 0.8rem !important;
+  text-transform: capitalize !important;
+}
+
+.dropdownContent a:hover {
+  background-color: var(--bg-cream);
+  color: var(--primary-blue) !important;
+}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+}
+
+.mobileMenuBtn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.mobileMenuBtn span {
+  width: 25px;
+  height: 2px;
+  background-color: var(--primary-blue);
+  transition: var(--transition-smooth);
+}
+
+@media (max-width: 992px) {
+  .navList {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navList {
+    display: none;
+  }
+  
+  .mobileMenuBtn {
+    display: flex;
+  }
+}
